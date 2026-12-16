@@ -1,5 +1,13 @@
 <html>
   <body>
-    Hello, world...
+    <span id='any'></span>
+    <script>
+      if (Date.now() >= '12/18/2026') {
+        document.getElementById('any').innerText = "It's time!";
+      }
+      else {
+        document.getElementById('any').innerText = "It's not time yet...";
+      }
+    </script>
   </body>
 </html>
