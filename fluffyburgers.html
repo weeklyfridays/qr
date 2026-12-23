@@ -2,7 +2,7 @@
   <body>
     <span id='any'></span>
     <script>
-      if (Date.now() >= '12/18/2026') {
+      if (Date.now() >= Date.parse('12/18/2026')) {
         document.getElementById('any').innerText = "It's time!";
       }
       else {
